@@ -1,0 +1,148 @@
+body {
+  font-family: "Inter", "DM Sans", Arial, sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #2d6be4;
+  font-size: 24px;
+  border-bottom: 2px solid #2d6be4;
+  padding-bottom: 8px;
+  margin-top: 0;
+}
+
+h2 {
+  color: #2d6be4;
+  font-size: 18px;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  color: #444;
+  font-size: 15px;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+h4 {
+  color: #555;
+  font-size: 13px;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+p {
+  margin: 0 0 10px 0;
+  color: #1a1a1a;
+}
+
+strong {
+  color: #2d6be4;
+}
+
+em {
+  color: #555;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+ul li {
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+ol li {
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 12px;
+}
+
+th {
+  background-color: #2d6be4;
+  color: white;
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: bold;
+}
+
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+  color: #1a1a1a;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 24px 0;
+}
+
+blockquote {
+  border-left: 4px solid #2d6be4;
+  margin: 16px 0;
+  padding: 8px 16px;
+  background-color: #f0f5ff;
+  color: #333;
+  font-style: italic;
+}
+
+code {
+  background-color: #f4f4f4;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 12px;
+  color: #333;
+}
+
+pre {
+  background-color: #f4f4f4;
+  padding: 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 11px;
+}
+
+/* Score badge — cover page */
+.score-badge {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2d6be4;
+  text-align: center;
+  display: block;
+  margin: 20px 0;
+}
+
+/* Section spacing */
+section {
+  margin-bottom: 24px;
+  page-break-inside: avoid;
+}
+
+/* Page break utility */
+.page-break {
+  page-break-after: always;
+}
