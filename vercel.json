@@ -1,24 +1,10 @@
 {
-  "devCommand": "vite --port $PORT --host",
   "buildCommand": "vite build",
   "outputDirectory": "dist",
   "framework": "vite",
   "functions": {
-    "api/webhook.js": {
-      "maxDuration": 30
-    },
-    "api/create-audit.js": {
-      "maxDuration": 60
-    },
-    "api/generate-pdf.js": {
-      "maxDuration": 30
-    }
-  },
-
-  "rewrites": [
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/$1"
-    }
-  ]
+    "api/webhook.js": { "maxDuration": 30 },
+    "api/create-audit.js": { "maxDuration": 60 },
+    "api/generate-pdf.js": { "maxDuration": 30 }
+  }
 }
